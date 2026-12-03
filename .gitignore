@@ -1,0 +1,6 @@
+__pycache__/
+out/
+competition.json
+transcripts.tar.gz
+muse-usage.jsonl
+prompt-screening.txt
