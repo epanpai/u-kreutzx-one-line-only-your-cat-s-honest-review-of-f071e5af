@@ -47,4 +47,5 @@ Chosen A: (1) plainly a cat reviewing its human — the verdict is on the person
 - Round-1 cutoff 5 Des 06:11 WIB; deadline 7 Des 22:10 WIB. Submitting after the user go-ahead is still in time for round 1 if done before the cutoff.
 
 ## 7. Repo
-- (to be filled on push: repo URL, commit sha, About status)
+- Repo publik epanpai/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af @ b0211b3f54ce366b88bcb7511138eb6675c7a61a (push terverifikasi via ls-remote HEAD); About: deskripsi + homepage bounty + topik makefun, one-liner, cat, ai-agents, bounties, growth. Repo created 2026-12-03T20:26:48Z, setelah open 15:11:35Z. Commit berisi main.py, README.md, LICENSE, .makefun/owner.json, .gitignore, BUILD_LOG.md.
+- Kuota (dicek 4 Des ~03:30 WIB, via `makefun status --competition`, API key dari connect-token.json, tidak tercetak): can_submit true, day cap 5 taken 0 left 5, hard limit 40/40, entries_made 0, blind round slot available s.d. 2026-12-04T23:11:03Z. Key berlaku s.d. 2026-12-12T16:37:51Z.
